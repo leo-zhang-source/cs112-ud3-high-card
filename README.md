@@ -1,6 +1,6 @@
 # High Card
 
-High Card is a JavaFX game for one player against the computer. The idea came from using the `Card` class in UD0 to build a deck and turning that deck into a game. Each side draws a card per round, and the higher rank earns a point, with aces high and no points for a tie. The game shows both cards, the scores, and the final result when the deck runs out.
+High Card is a JavaFX game for one player against the computer. I enjoy playing Hearthstone, so I used the `Card` class from UD0 to make a card game of my own. Each side draws a card per round, and the higher rank earns a point, with aces high and no points for a tie. The game shows both cards, the scores, and the final result when the deck runs out.
 
 ## Demo
 
